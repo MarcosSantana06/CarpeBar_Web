@@ -1044,7 +1044,7 @@ address { font-style: normal; }
     padding: 0.8rem 2rem;
     font-size: var(--size-md);
   }
-}
+
 
 /* ==============================================
    17. ACCESIBILIDAD — REDUCED MOTION
@@ -1056,4 +1056,16 @@ address { font-style: normal; }
   .hero__tagline,
   .hero__actions       { animation: none; opacity: 1; transform: none; }
   .hero__scroll-hint   { animation: none; }
+}
+
+
+/* Info Desarrollador */
+.dev-credit {
+  color: rgba(245, 239, 228, 0.35);
+  font-size: var(--size-xs);
+  transition: color var(--duration) var(--ease);
+}
+
+.dev-credit:hover {
+  color: #45100c8c;
 }
