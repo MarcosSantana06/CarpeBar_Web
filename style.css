@@ -218,18 +218,16 @@ address { font-style: normal; }
   top: 0;
   left: 0;
   right: 0;
-  z-index: 1000;
+  z-index: 100;
   padding-block: 1rem;
   /* Se vuelve opaco al hacer scroll — lógica en script.js */
   transition: background-color var(--duration) var(--ease),
-              padding var(--duration) var(--ease),
-              backdrop-filter var(--duration) var(--ease);
+              padding var(--duration) var(--ease);
 }
 
 /* Estado scrolled: fondo semi-opaco con blur */
 .site-header.scrolled {
-  background-color: rgba(14, 10, 6, 0.92);
-  backdrop-filter: blur(12px);
+  background-color: rgba(14, 10, 6, 0.97);
   padding-block: 0.6rem;
   border-bottom: 1px solid var(--color-border);
 }
@@ -996,24 +994,43 @@ address { font-style: normal; }
    ============================================== */
 @media (max-width: 899px) {
 
-  .nav-toggle { display: flex; }
+  .nav-toggle { display: flex; }   /* ← esto muestra las rayitas */
 
-  /* Menú oculto por defecto en móvil */
   .nav-menu {
     display: none;
     position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
+    top: 0; left: 0; right: 0; bottom: 0;
     background-color: rgba(14, 10, 6, 0.97);
     backdrop-filter: blur(16px);
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: var(--space-lg);
-    z-index: 9999;
+    gap: 2rem;
+    z-index: 200;
+    padding: 2rem;
   }
+
+  .nav-menu.open { display: flex; }
+
+  .nav-link {
+    font-size: 1.5rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(200, 132, 58, 0.2);
+    width: 100%;
+    text-align: center;
+    color: var(--color-text-light);
+  }
+
+  .nav-link--cta {
+    margin-top: 1rem;
+    border: 2px solid var(--color-amber);
+    border-radius: 4px;
+    padding: 0.8rem 2.5rem;
+    color: var(--color-amber);
+    width: auto;
+  }
+
+}   /* ← llave de cierre del @media */
 
   /* Menú visible cuando tiene la clase .open */
   .nav-menu.open { display: flex; }

@@ -60,6 +60,7 @@ const CONFIG = {
   const toggle  = document.getElementById('navToggle');
   const menu    = document.getElementById('navMenu');
   const navLinks = document.querySelectorAll('.nav-link');
+  const header = document.getElementById('site-header');
 
   if (!toggle || !menu) return;
 
@@ -70,6 +71,7 @@ const CONFIG = {
 
     // Bloquear el scroll del body cuando el menú está abierto
     document.body.style.overflow = isOpen ? 'hidden' : '';
+
   });
 
   // Cerrar menú al hacer clic en un enlace de navegación
