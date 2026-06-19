@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- =============================================
+       META BÁSICOS Y SEO LOCAL
+       ============================================= -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carpebar | Bar Lounge & Terraza en Matanzas, Cuba</title>
+  <meta name="description" content="Carpebar — Bar Lounge y Terraza en Matanzas, Cuba. Cócteles artesanales, ambiente íntimo y terraza al aire libre. Abierto todos los días de 10 am a 2 am." />
+  <meta name="keywords" content="Carpebar, bar Matanzas, lounge Matanzas, terraza Cuba, cócteles Matanzas, Carpe Diem bar" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph (vista previa en Google / redes sociales) -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="Carpebar | Bar Lounge & Terraza — Matanzas, Cuba" />
+  <meta property="og:description" content="Cócteles artesanales, terraza al aire libre y un ambiente que invita a quedarse. Ven a Carpebar." />
+  <meta property="og:image" content="unnamed__8_.webp" />
+  <meta property="og:locale" content="es_CU" />
+
+  <!-- Fuentes tipográficas (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Iconos (Font Awesome para WhatsApp, Instagram, teléfono, etc.) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Hoja de estilos principal -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       NAVEGACIÓN PRINCIPAL
+       ============================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-inner">
+      <!-- Logo / nombre del restaurante -->
+      <a href="#hero" class="nav-logo">Carpebar</a>
+
+      <!-- Botón hamburguesa (solo visible en móvil) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Menú de navegación -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">Nosotros</a></li>
+        <li><a href="#gallery" class="nav-link">Galería</a></li>
+        <li><a href="#services" class="nav-link">Servicios</a></li>
+        <li><a href="#hours" class="nav-link">Horario</a></li>
+        <li><a href="#contact" class="nav-link nav-link--cta">Contactar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- =============================================
+       HERO — SECCIÓN PRINCIPAL
+       ============================================= -->
+  <section class="hero" id="hero">
+    <!-- Imagen de fondo del hero -->
+    <div class="hero__bg" style="background-image: url('caption.jpg');"></div>
+    <!-- Capa de color superpuesta -->
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow">Bar Lounge &amp; Terraza · Matanzas, Cuba</p>
+      <h1 class="hero__title">
+        <span class="hero__title-main">Carpe</span><span class="hero__title-accent">bar</span>
+      </h1>
+      <p class="hero__tagline">
+        Donde cada noche se convierte en el momento que quieres recordar.
+      </p>
+      <div class="hero__actions">
+        <a href="#about" class="btn btn--outline">Descúbrenos</a>
+        <a href="#contact" class="btn btn--primary">Visítanos</a>
+      </div>
+    </div>
+
+    <!-- Flecha de scroll hacia abajo -->
+    <a href="#about" class="hero__scroll-hint" aria-label="Desplazar hacia abajo">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- =============================================
+       SOBRE NOSOTROS
+       ============================================= -->
+  <section class="about section" id="about">
+    <div class="container about__grid">
+      <!-- Imagen lateral -->
+      <div class="about__image-wrap">
+        <img src="CarpeBar2.webp" alt="Interior del Carpebar con ambiente cálido" class="about__image" loading="lazy" />
+        <img src="CarpeBar1.webp" alt="Terraza decorada del Carpebar" class="about__image about__image--second" loading="lazy" />
+      </div>
+
+      <!-- Texto -->
+      <div class="about__text">
+        <p class="section-eyebrow">Sobre nosotros</p>
+        <h2 class="section-title">Un lugar donde el tiempo&nbsp;sabe diferente</h2>
+
+        <p class="about__body">
+          Carpebar nació con una sola convicción: que un buen trago merece el escenario correcto.
+          Nuestra terraza al aire libre, envuelta en luces cálidas y el murmullo de la noche matancera,
+          es el lugar donde el estrés se queda en la puerta y el disfrute toma su lugar.
+        </p>
+        <p class="about__body">
+          Nuestros bartenders cuidan cada preparación con el mismo mimo que se pone en una buena conversación.
+          Ron cubano de primera, combinaciones clásicas y propuestas propias que reflejan la identidad y el carácter de Matanzas.
+        </p>
+        <p class="about__body">
+          Ya sea una noche íntima en pareja, una reunión entre amigos o simplemente el placer de estar solo frente a un buen cóctel,
+          en Carpebar siempre encontrarás tu rincón.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       GALERÍA DE IMÁGENES
+       ============================================= -->
+  <section class="gallery section section--dark" id="gallery">
+    <div class="container">
+      <p class="section-eyebrow section-eyebrow--light">Galería</p>
+      <h2 class="section-title section-title--light">El ambiente que te espera</h2>
+    </div>
+
+    <!-- Grid de fotografías -->
+    <div class="gallery__grid" id="galleryGrid">
+      <div class="gallery__item gallery__item--tall">
+        <img src="CarpeBar8.webp" alt="Ron Havana Club y habanos en el Carpebar" loading="lazy" />
+      </div>
+      <div class="gallery__item">
+        <img src="CarpeBar12.webp" alt="Bar del Carpebar con iluminación cálida" loading="lazy" />
+      </div>
+      <div class="gallery__item">
+        <img src="CarpeBar9.webp" alt="Lámpara de cobre característica del Carpebar" loading="lazy" />
+      </div>
+      <div class="gallery__item gallery__item--wide">
+        <img src="caption.jpg" alt="Lounge interior del Carpebar" loading="lazy" />
+      </div>
+      <div class="gallery__item">
+        <img src="CarpeBar11.webp" alt="Vista del mostrador del bar" loading="lazy" />
+      </div>
+      <div class="gallery__item">
+        <img src="CarpeBar7.webp" alt="Sala interior del Carpebar" loading="lazy" />
+      </div>
+      <div class="gallery__item gallery__item--tall">
+        <img src="CarpeBar4.jpg" alt="Terraza decorada en Navidad" loading="lazy" />
+      </div>
+      <div class="gallery__item gallery__item--wide">
+        <img src="bar-restaurante-en-matanzas.jpg" alt="Pareja disfrutando en Carpebar" loading="lazy" />
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista de imagen ampliada">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+      <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Imagen anterior"><i class="fa-solid fa-chevron-left"></i></button>
+      <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+      <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Imagen siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SERVICIOS / PUNTOS DESTACADOS
+       ============================================= -->
+  <section class="services section" id="services">
+    <div class="container">
+      <p class="section-eyebrow">Lo que ofrecemos</p>
+      <h2 class="section-title">Experiencias que valen la pena</h2>
+
+      <div class="services__grid">
+
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-umbrella-beach"></i></div>
+          <h3 class="service-card__title">Terraza al aire libre</h3>
+          <p class="service-card__desc">Disfruta de la brisa matancera bajo el cielo abierto, en un espacio pensado para relajarte y conectar.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-martini-glass-citrus"></i></div>
+          <h3 class="service-card__title">Cócteles artesanales</h3>
+          <p class="service-card__desc">Ron cubano de primera, combinaciones clásicas y creaciones propias elaboradas por nuestros bartenders.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-couch"></i></div>
+          <h3 class="service-card__title">Ambiente lounge</h3>
+          <p class="service-card__desc">Espacios íntimos y cómodos para charlar, celebrar o simplemente desconectar del mundo.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon"><i class="fa-solid fa-music"></i></div>
+          <h3 class="service-card__title">Buena música</h3>
+          <p class="service-card__desc">La banda sonora perfecta para cada momento, desde el atardecer hasta las últimas horas de la noche.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       HORARIO
+       ============================================= -->
+  <section class="hours section section--dark" id="hours">
+    <div class="container hours__inner">
+      <div class="hours__text">
+        <p class="section-eyebrow section-eyebrow--light">Horario</p>
+        <h2 class="section-title section-title--light">Siempre abiertos para ti</h2>
+        <p class="hours__note">Carpebar abre sus puertas todos los días de la semana. Sin excepciones.</p>
+      </div>
+      <div class="hours__schedule">
+        <div class="hours__row">
+          <span class="hours__days">Lunes — Domingo</span>
+          <span class="hours__time">10:00 am — 2:00 am</span>
+        </div>
+        <p class="hours__sub">Abierto 365 días al año · 16 horas diarias</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       UBICACIÓN Y MAPA
+       ============================================= -->
+  <section class="location section" id="location">
+    <div class="container location__inner">
+      <div class="location__info">
+        <p class="section-eyebrow">Dónde encontrarnos</p>
+        <h2 class="section-title">Estamos en el corazón de Matanzas</h2>
+        <address class="location__address">
+          <i class="fa-solid fa-location-dot"></i>
+          C. Medio, 2CWF+9JF,<br />Matanzas, Cuba
+        </address>
+        <a href="https://maps.google.com/?q=Carpebar+Matanzas+Cuba" target="_blank" rel="noopener" class="btn btn--outline btn--small">
+          Abrir en Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+      <!-- Mapa embebido de Google Maps -->
+      <div class="location__map">
+        <iframe
+          title="Ubicación de Carpebar en Google Maps"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3753.5!2d-81.5781!3d23.0418!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88dea1e2b46eb99b%3A0x71c9e0e78f34cf5!2sCarpe%20Bar%20Lounge!5e0!3m2!1ses!2scu!4v1700000000000"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CONTACTO
+       ============================================= -->
+  <section class="contact section section--dark" id="contact">
+    <div class="container contact__inner">
+      <p class="section-eyebrow section-eyebrow--light">Contacto</p>
+      <h2 class="section-title section-title--light">Hablemos</h2>
+      <p class="contact__subtitle">¿Tienes una pregunta o quieres reservar tu mesa? Contáctanos directamente.</p>
+
+      <div class="contact__buttons">
+
+        <!-- Botón WhatsApp -->
+        <a href="#" class="contact-btn contact-btn--whatsapp" id="whatsappBtn" aria-label="Chatear por WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp</span>
+        </a>
+
+        <!-- Botón de llamada telefónica -->
+        <a href="tel:+5358672995" class="contact-btn contact-btn--phone" aria-label="Llamar a Carpebar">
+          <i class="fa-solid fa-phone"></i>
+          <span>Llamar</span>
+        </a>
+
+        <!-- Botón de Instagram -->
+        <a href="https://www.instagram.com/_carpe_bar_restaurante?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" class="contact-btn contact-btn--instagram" aria-label="Visitar Instagram de Carpebar">
+          <i class="fa-brands fa-instagram"></i>
+          <span>Instagram</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+
+      <div class="footer__brand">
+        <span class="footer__logo">Carpebar</span>
+        <p class="footer__tagline">Bar Lounge &amp; Terraza · Matanzas, Cuba</p>
+        <address class="footer__address">C. Medio, 2CWF+9JF, Matanzas, Cuba</address>
+      </div>
+
+      <div class="footer__links">
+        <p class="footer__links-title">Accesos directos</p>
+        <div class="footer__actions">
+          <a href="#" class="footer-link" id="footerWhatsapp" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+          </a>
+          <a href="tel:+5358672995" class="footer-link" aria-label="Llamar">
+            <i class="fa-solid fa-phone"></i> Llamar
+          </a>
+          <a href="https://www.instagram.com/_carpe_bar_restaurante?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" class="footer-link" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i> Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__hours">
+        <p class="footer__links-title">Horario</p>
+        <p>Lun — Dom</p>
+        <p>10:00 am — 2:00 am</p>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span id="footerYear"></span> Carpebar · Matanzas, Cuba. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Script principal -->
+  <script src="script.js"></script>
+</body>
+</html>
